@@ -8,6 +8,7 @@
   const offsets = {
     demand: 6.2,
     luxury: 6,
+    inventory: 6.2,
     disentanglement: 5.6,
     audience: 5.4,
     fraud: 3.4,
