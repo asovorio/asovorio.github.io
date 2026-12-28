@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en-GB" data-sky="dusk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101322">
+  <title>Cristian Izquierdo · Data Scientist</title>
+  <meta name="description" content="Cristian Izquierdo, data scientist in Barcelona. Projects in demand forecasting, conversation disentanglement with LLMs, TV audience measurement and fraud detection.">
+  <link rel="canonical" href="https://asovorio.github.io/">
+  <meta property="og:title" content="Cristian Izquierdo">
+  <meta property="og:description" content="Data scientist in Barcelona.">
+  <meta property="og:url" content="https://asovorio.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="https://asovorio.github.io/assets/barcelona.png">
+  <meta property="og:image:alt" content="Pixel art of the Barcelona skyline at sunset, with the Sagrada Família and Tibidabo.">
+  <link rel="icon" href="assets/flower.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/page.css">
+  <noscript>
+    <style>
+      .switches,.art,#gallery{display:none}
+      .works noscript{display:contents}
+      .works img{width:100%;height:auto;image-rendering:pixelated}
+      .sky{background-image:url(assets/barcelona.png);height:min(45vw,670px);min-height:290px}
+      @media(max-width:560px){
+        .sky{background-image:url(assets/barcelona-mobile.png);height:clamp(398px,123vw,600px)}
+      }
+    </style>
+  </noscript>
+  <script defer src="assets/barcelona.js"></script>
+  <script defer src="assets/thumbs/pixels.js"></script>
+  <script defer src="assets/thumbs/demand.js"></script>
+  <script defer src="assets/thumbs/disentanglement.js"></script>
+  <script defer src="assets/thumbs/audience.js"></script>
+  <script defer src="assets/thumbs/fraud.js"></script>
+  <script defer src="assets/page.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="sky">
+    <canvas id="skyline" aria-hidden="true"></canvas>
+    <div class="toolbar">
+      <div class="local pixel">
+        <img src="assets/flower.svg" width="22" height="22" alt="">
+        Barcelona <time id="time"></time>
+      </div>
+      <div class="switches">
+        <button id="light" type="button" aria-label="Switch to night sky" title="Switch to night sky">
+          <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true">
+            <path class="moon" fill="#ffde93" d="M6 1h3v1H7v2H6v4h1v2h2v1h4v-1h2v2h-2v2h-2v1H5v-1H3v-2H1V6h1V4h2V2h2Z"/>
+            <path class="moon" fill="#fff3cd" d="M12 2h1v2h2v1h-2v2h-1V5h-2V4h2zM4 3h2v1H4z"/>
+            <path class="sun" fill="#ffd47d" d="M7 0h2v3H7zM0 7h3v2H0zm13 0h3v2h-3zM7 13h2v3H7zM2 2h2v2H2zm10 0h2v2h-2zM2 12h2v2H2zm10 0h2v2h-2zM6 4h4v1h1v1h1v4h-1v1h-1v1H6v-1H5v-1H4V6h1V5h1z"/>
+          </svg>
+        </button>
+        <button id="motion" type="button" aria-label="Pause animations" title="Pause animations">
+          <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true">
+            <path class="pause" fill="currentColor" d="M3 2h4v12H3zm6 0h4v12H9z"/>
+            <path class="play" fill="currentColor" d="M3 1h2v1h2v1h2v2h2v1h2v1h2v2h-2v1h-2v1H9v2H7v1H5v1H3z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mast">
+      <h1>Cristian Izquierdo</h1>
+      <p class="pixel">Data Scientist</p>
+    </div>
+  </header>
+  <main id="main">
+    <section class="about" aria-label="About me">
+      <!-- Replace flower-tile.svg with a square photo, and set the alt text to your name. -->
+      <figure class="portrait">
+        <img src="assets/flower-tile.svg" width="320" height="320" alt="">
+      </figure>
+      <div class="bio">
+        <p>I'm a data scientist at <a href="https://www.ailylabs.com/">Aily Labs</a> in Barcelona, where I build forecasting models that large companies use in production.</p>
+        <p>At the University of Sydney, I researched how language models can untangle overlapping conversations. Before that, I worked on Spain's official TV audience measurement at Kantar.</p>
+      </div>
+      <nav class="contact" aria-label="Contact and profiles">
+        <a href="mailto:cristianizquierdoromero@gmail.com">
+          <svg viewBox="0 0 20 18" aria-hidden="true"><path fill="#f3c58d" d="M1 3h18v13H1z"/><path fill="#fff1ce" d="M1 3h18v3H1zM4 6h12v2H4zm2 2h8v1H6zm2 1h4v2H8z"/><path fill="#b46b52" d="M1 5h2v1h2v2h2v1h2v1h2V9h2V8h2V6h2V5h2v2h-2v1h-2v2h-2v1h-2v1H9v-1H7v-1H5V8H3V7H1z"/></svg>
+          Email
+        </a>
+        <a href="https://github.com/asovorio">
+          <svg viewBox="0 0 20 18" aria-hidden="true"><path fill="#ddd8f5" d="M3 1h2v1h2v1h6V2h2V1h2v5h1v5h-2v2h-4v1h2v4H6v-2H3v-1H2v-2h1v1h2v1h2v-2H4v-1H2v-2H1V6h2z"/><path fill="#302b54" d="M4 7h12v4H4z"/><path fill="#fff0cf" d="M6 8h2v2H6zm6 0h2v2h-2z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/cristian-izquierdo">
+          <svg viewBox="0 0 20 18" aria-hidden="true"><path fill="#649bd9" d="M2 1h16v16H2z"/><path fill="#eef5ff" d="M4 4h3v2H4zm0 3h3v8H4zm5 0h2v1h1V7h3v1h1v7h-3v-5h-2v5H9z"/></svg>
+          LinkedIn
+        </a>
+      </nav>
+    </section>
+
+    <ul class="affiliations" aria-label="Experience">
+      <li><a href="https://www.ailylabs.com/">
+        <img src="assets/marks/aily.svg" width="40" height="40" alt="">
+        <span><strong>Aily Labs</strong><span>Data scientist</span><span class="years">2025 – present</span></span>
+      </a></li>
+      <li><a href="https://www.sydney.edu.au/">
+        <img src="assets/marks/sydney.svg" width="40" height="40" alt="">
+        <span><strong>University of Sydney</strong><span>Graduate researcher</span><span class="years">2025 – 2026</span></span>
+      </a></li>
+      <li><a href="https://www.kantar.com/">
+        <img src="assets/marks/kantar.svg" width="40" height="40" alt="">
+        <span><strong>Kantar</strong><span>Data scientist</span><span class="years">2023 – 2024</span></span>
+      </a></li>
+    </ul>
+
+    <nav id="projects" class="research-head" aria-label="Projects">
+      <a href="#forecasting">Forecasting</a>
+      <a href="#language">Language AI</a>
+      <a href="#audience-measurement">Audience</a>
+      <a href="#fraud-detection">Fraud</a>
+      <button id="gallery" type="button" aria-haspopup="dialog">
+        <svg width="16" height="14" viewBox="0 0 16 14" fill="currentColor" aria-hidden="true" shape-rendering="crispEdges">
+          <path fill-rule="evenodd" d="M0 0h16v14H0zm3 2v10h10V2zM1 2v2h1V2zm0 4v2h1V6zm0 4v2h1v-2zm13-8v2h1V2zm0 4v2h1V6zm0 4v2h1v-2z"/>
+          <path d="M6 4h1v1h2v1h2v2H9v1H7v1H6z"/>
+        </svg>
+        View gallery
+      </button>
+    </nav>
+
+    <section id="forecasting" aria-labelledby="forecasting-title">
+      <h2 id="forecasting-title">Forecasting</h2>
+      <ul class="works">
+        <li id="demand">
+          <button type="button" class="art" aria-label="Enlarge the demand forecasting animation" aria-haspopup="dialog">
+            <canvas width="160" height="120" data-research="demand">Two demand forecasts start at the same week.</canvas>
+          </button>
+          <noscript><img width="160" height="120" src="assets/thumbs/demand.png" alt="Two demand forecasts start at the same week."></noscript>
+          <div>
+            <h3>Demand forecasting <span>Fortune 500 pharma</span></h3>
+            <p>I built a demand forecasting model for the multi-billion-dollar supply chain of a Fortune 500 pharma company, benchmarked against an existing one. In production, it improved accuracy (1&nbsp;−&nbsp;WAPE) by 2.5 percentage points.</p>
+            <p>I led the technical work in a team of three data scientists, from the main model design decisions to the experiments. The best method was a hybrid of local statistical models, transformer foundation models and global boosting models, combined according to how intermittent and variable each demand series was.</p>
+            <div class="resources"><span>Aily Labs · 2025 – present</span></div>
+            <p class="explanation" hidden>Mint is weekly demand. Two forecasts start at the white line, one from the new model (gold) and one from the existing model (blue). As real demand arrives, the lilac gaps show how far the existing model’s forecast falls from it. The chart uses invented data. The 2.5 point gain in accuracy, measured as 1 − WAPE, is the project’s result in production.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="language" aria-labelledby="language-title">
+      <h2 id="language-title">Language AI</h2>
+      <ul class="works">
+        <li id="disentanglement">
+          <button type="button" class="art" aria-label="Enlarge the conversation disentanglement animation" aria-haspopup="dialog">
+            <canvas width="160" height="120" data-research="disentanglement">Mixed chat messages are sorted into three conversations.</canvas>
+          </button>
+          <noscript><img width="160" height="120" src="assets/thumbs/disentanglement.png" alt="Mixed chat messages are sorted into three conversations."></noscript>
+          <div>
+            <h3>Conversation disentanglement <span>LLM research</span></h3>
+            <p>In a busy group chat, several conversations overlap. I developed an LLM-based approach that works out which messages belong together. It improved state-of-the-art precision by 8% on the Ubuntu IRC dataset.</p>
+            <div class="resources"><span>University of Sydney · 2025 – 2026</span><a href="https://github.com/asovorio/llm-zero-shot-disentanglement">Code</a></div>
+            <p class="explanation" hidden>All nine messages arrive in one channel. The language model reads them in order and gives each one a colour for the conversation it belongs to. The messages then separate into three threads. The messages are schematic and do not come from the dataset.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="audience-measurement" aria-labelledby="audience-measurement-title">
+      <h2 id="audience-measurement-title">Audience measurement</h2>
+      <ul class="works">
+        <li id="audience">
+          <button type="button" class="art" aria-label="Enlarge the TV audience measurement animation" aria-haspopup="dialog">
+            <canvas width="160" height="120" data-research="audience">Gaps in a TV audience chart fill in to form a smooth curve.</canvas>
+          </button>
+          <noscript><img width="160" height="120" src="assets/thumbs/audience.png" alt="Gaps in a TV audience chart fill in to form a smooth curve."></noscript>
+          <div>
+            <h3>TV audience measurement <span>Kantar</span></h3>
+            <p>Spain’s official TV ratings are based on a panel of 7,000 people meters. The goal was to add finer detail, by province and channel, and to reduce the number of zero audiences. With Kantar’s AI team, I developed a statistical model that improved the precision and granularity of the ratings. It cut zero audiences by more than 90% while keeping audience shares stable.</p>
+            <p>I was in charge of the technical development, and contributed to the algorithm design led by the head of statistics and a principal data scientist. I also deployed the model as an Airflow pipeline, with 100% uptime over its first six months. The ratings underpin a $2B ad market, and the industry approved the model unanimously.</p>
+            <div class="resources"><span>Kantar · 2023 – 2024</span><a href="https://www.elconfidencial.com/television/2023-03-23/kantar-solucion-medicion-audiencias-television-tamaescale_3598186/">El Confidencial</a><a href="https://videoweek.com/2024/01/16/how-spanish-broadcasters-have-cut-out-zero-ratings/">VideoWeek</a></div>
+            <p class="explanation" hidden>The screen shows one channel in one province over a day. At first, many time slots have no measured viewers (pink) and the rest jump up and down. As the model passes across the chart, the empty slots fill in and the audience follows a smoother curve. The counter tracks the zeros that remain. All figures in the animation are invented.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="fraud-detection" aria-labelledby="fraud-detection-title">
+      <h2 id="fraud-detection-title">Fraud detection</h2>
+      <ul class="works">
+        <li id="fraud">
+          <button type="button" class="art" aria-label="Enlarge the internal fraud detection animation" aria-haspopup="dialog">
+            <canvas width="160" height="120" data-research="fraud">A flagged receipt is traced to a store on a world map.</canvas>
+          </button>
+          <noscript><img width="160" height="120" src="assets/thumbs/fraud.png" alt="A flagged receipt is traced to a store on a world map."></noscript>
+          <div>
+            <h3>Internal fraud detection <span>Mango</span></h3>
+            <p>The aim was to reduce the manual review of internal fraud alerts across more than 2,500 Mango points of sale, with machine learning suggesting the top cases to check.</p>
+            <p>I built the solution end to end, with guidance from the data science team. I also ran the weekly meetings with the fraud detection team, gathering their requirements and presenting progress. The result was a set of new and improved alerts, an outlier detection model running daily on Airflow and a Streamlit dashboard to explore the cases. It was also my Bachelor’s thesis, graded 9.6/10.</p>
+            <div class="resources"><span>Mango · 2022 – 2023</span></div>
+            <p class="explanation" hidden>Each gold dot is a point of sale. Receipts pass under the scanner one by one. When one looks unusual, it turns red and a line leads back to its store. The store positions and receipts are invented, and the scene does not describe the detection rules.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <a class="pixel" href="#top">Back to Barcelona <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog aria-labelledby="viewer-title">
+    <div class="viewer-header">
+      <h2 id="viewer-title" aria-live="polite" aria-atomic="true" tabindex="-1"></h2>
+      <button id="close" aria-label="Close" autofocus>
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3l14 14m0-14L3 17"/></svg>
+      </button>
+    </div>
+    <canvas id="large" width="160" height="120"></canvas>
+    <div class="controls">
+      <button id="playback" type="button">Pause</button>
+      <input id="seek" type="range" min="0" max="7.99" step="0.01" value="0" aria-label="Time in the illustration">
+      <output for="seek" aria-live="off"></output>
+    </div>
+    <p id="description"></p>
+    <div class="turn">
+      <button id="previous" type="button">← Previous</button>
+      <button id="next" type="button">Next →</button>
+    </div>
+  </dialog>
+</body>
+</html>

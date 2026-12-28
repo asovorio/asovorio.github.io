@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" shape-rendering="crispEdges">
+  <title>A television with an audience chart</title>
+  <path fill="#fff1bc" d="M12 1h2v2h2v2h2v2h4V5h2V3h2V1h2v3h-2v2h-2v3H16V6h-2V4h-2z"/>
+  <path fill="#745267" d="M5 9h30v1h2v2h1v21h-1v2h-3v3h-4v-3H10v3H6v-3H3v-2H2V12h1v-2h2z"/>
+  <path fill="#e7c595" d="M5 9h30v1h2v2h1v19h-1v2H3v-2H2V12h1v-2h2z"/>
+  <path fill="#fffbed" d="M5 9h30v1H5zM3 11h1v19H3z"/>
+  <path fill="#101d35" d="M7 12h21v1h1v17h-1v1H7v-1H6V13h1z"/>
+  <path fill="#ae99e8" d="M8 25h3v4H8zM12 21h3v8h-3zM16 23h3v6h-3zM20 16h3v13h-3zM24 19h3v10h-3z"/>
+  <path fill="#e8dfff" d="M8 25h3v1H8zM12 21h3v1h-3zM16 23h3v1h-3zM20 16h3v1h-3zM24 19h3v1h-3z"/>
+  <path fill="#a34d4e" d="M31 14h4v4h-4zM31 21h4v4h-4z"/><path fill="#ec8051" d="M31 14h3v3h-3zM31 21h3v3h-3z"/>
+</svg>
