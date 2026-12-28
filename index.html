@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101322">
-  <title>Cristian Izquierdo · Data Scientist</title>
-  <meta name="description" content="Cristian Izquierdo, data scientist in Barcelona. Projects in demand forecasting, conversation disentanglement with LLMs, TV audience measurement and fraud detection.">
+  <title>Cristian Izquierdo · Applied AI Engineer / Data Scientist</title>
+  <meta name="description" content="Cristian Izquierdo, Applied AI Engineer and Data Scientist in Barcelona. Projects in demand and sales forecasting, conversation disentanglement with LLMs, TV audience measurement and fraud detection.">
   <link rel="canonical" href="https://asovorio.github.io/">
   <meta property="og:title" content="Cristian Izquierdo">
-  <meta property="og:description" content="Data scientist in Barcelona.">
+  <meta property="og:description" content="Applied AI Engineer / Data Scientist in Barcelona.">
   <meta property="og:url" content="https://asovorio.github.io/">
   <meta property="og:type" content="profile">
   <meta property="og:image" content="https://asovorio.github.io/assets/barcelona.png">
@@ -30,6 +30,7 @@
   <script defer src="assets/barcelona.js"></script>
   <script defer src="assets/thumbs/pixels.js"></script>
   <script defer src="assets/thumbs/demand.js"></script>
+  <script defer src="assets/thumbs/luxury.js"></script>
   <script defer src="assets/thumbs/disentanglement.js"></script>
   <script defer src="assets/thumbs/audience.js"></script>
   <script defer src="assets/thumbs/fraud.js"></script>
@@ -62,18 +63,17 @@
     </div>
     <div class="mast">
       <h1>Cristian Izquierdo</h1>
-      <p class="pixel">Data Scientist</p>
+      <p class="pixel">Applied AI Engineer / Data Scientist</p>
     </div>
   </header>
   <main id="main">
     <section class="about" aria-label="About me">
-      <!-- Replace flower-tile.svg with a square photo, and set the alt text to your name. -->
       <figure class="portrait">
-        <img src="assets/flower-tile.svg" width="320" height="320" alt="">
+        <img src="assets/cristian.jpg" width="420" height="420" alt="Cristian Izquierdo">
       </figure>
       <div class="bio">
-        <p>I'm a data scientist at <a href="https://www.ailylabs.com/">Aily Labs</a> in Barcelona, where I build forecasting models that large companies use in production.</p>
-        <p>At the University of Sydney, I researched how language models can untangle overlapping conversations. Before that, I worked on Spain's official TV audience measurement at Kantar.</p>
+        <p>I'm a Data Scientist at <a href="https://www.ailylabs.com/">Aily Labs</a> in Barcelona, where I build forecasting models and GenAI/LLM solutions that large companies use in production.</p>
+        <p>At the University of Sydney, I researched NLP, applying LLMs to separate the overlapping conversations in group chats. Before that, I worked on a new statistical model for Spain's official TV audience measurement at Kantar.</p>
       </div>
       <nav class="contact" aria-label="Contact and profiles">
         <a href="mailto:cristianizquierdoromero@gmail.com">
@@ -91,18 +91,30 @@
       </nav>
     </section>
 
-    <ul class="affiliations" aria-label="Experience">
+    <ul class="affiliations" aria-label="Experience and education">
       <li><a href="https://www.ailylabs.com/">
         <img src="assets/marks/aily.svg" width="40" height="40" alt="">
-        <span><strong>Aily Labs</strong><span>Data scientist</span><span class="years">2025 – present</span></span>
+        <span><strong>Aily Labs</strong><span>Data Scientist</span><span class="years">2025 – present</span></span>
       </a></li>
       <li><a href="https://www.sydney.edu.au/">
         <img src="assets/marks/sydney.svg" width="40" height="40" alt="">
-        <span><strong>University of Sydney</strong><span>Graduate researcher</span><span class="years">2025 – 2026</span></span>
+        <span><strong>University of Sydney</strong><span>Graduate Researcher</span><span class="years">2025 – 2026</span></span>
       </a></li>
       <li><a href="https://www.kantar.com/">
         <img src="assets/marks/kantar.svg" width="40" height="40" alt="">
-        <span><strong>Kantar</strong><span>Data scientist</span><span class="years">2023 – 2024</span></span>
+        <span><strong>Kantar</strong><span>Data Scientist</span><span class="years">2023 – 2024</span></span>
+      </a></li>
+      <li><a href="https://www.mango.com/">
+        <img src="assets/marks/mango.svg" width="40" height="40" alt="">
+        <span><strong>Mango</strong><span>Data Scientist Intern</span><span class="years">2022 – 2023</span></span>
+      </a></li>
+      <li><a href="https://www.upc.edu/en">
+        <img src="assets/marks/upc.svg" width="40" height="40" alt="">
+        <span><strong><abbr title="Polytechnic University of Catalonia">UPC</abbr></strong><span>BSc Computer Science</span><span class="years">2018 – 2022</span></span>
+      </a></li>
+      <li><a href="https://www.ed.ac.uk/">
+        <img src="assets/marks/edinburgh.svg" width="40" height="40" alt="">
+        <span><strong>University of Edinburgh</strong><span>Erasmus+ Exchange</span><span class="years">2022</span></span>
       </a></li>
     </ul>
 
@@ -131,9 +143,22 @@
           <div>
             <h3>Demand forecasting <span>Fortune 500 pharma</span></h3>
             <p>I built a demand forecasting model for the multi-billion-dollar supply chain of a Fortune 500 pharma company, benchmarked against an existing one. In production, it improved accuracy (1&nbsp;−&nbsp;WAPE) by 2.5 percentage points.</p>
-            <p>I led the technical work in a team of three data scientists, from the main model design decisions to the experiments. The best method was a hybrid of local statistical models, transformer foundation models and global boosting models, combined according to how intermittent and variable each demand series was.</p>
+            <p>I led the technical work in a team of three Data Scientists, from the main model design decisions to the experiments. The best method was a hybrid of local statistical models, transformer foundation models and global boosting models, combined according to how intermittent and variable each SKU’s time series was.</p>
             <div class="resources"><span>Aily Labs · 2025 – present</span></div>
             <p class="explanation" hidden>Mint is weekly demand. Two forecasts start at the white line, one from the new model (gold) and one from the existing model (blue). As real demand arrives, the lilac gaps show how far the existing model’s forecast falls from it. The chart uses invented data. The 2.5 point gain in accuracy, measured as 1 − WAPE, is the project’s result in production.</p>
+          </div>
+        </li>
+        <li id="luxury">
+          <button type="button" class="art" aria-label="Enlarge the luxury sales forecasting animation" aria-haspopup="dialog">
+            <canvas width="160" height="120" data-research="luxury">Sparse sales histories feed one shared model that forecasts each product.</canvas>
+          </button>
+          <noscript><img width="160" height="120" src="assets/thumbs/luxury.png" alt="Sparse sales histories feed one shared model that forecasts each product."></noscript>
+          <div>
+            <h3>Net sales forecasting <span>Luxury fashion</span></h3>
+            <p>A global luxury fashion retailer wanted a machine learning model to predict net sales for all its SKUs across all its markets. The model I developed delivered strong accuracy in production, despite highly intermittent demand and short sales histories for most SKUs.</p>
+            <p>I had full ownership of the project and worked autonomously, together with an intern. The best method reframed the problem as a regression, with a global boosting model that learned across present and past SKUs. This cross-learning helped it overcome the extreme intermittence and variance of the data at SKU-market level, where luxury sales volumes are very low.</p>
+            <div class="resources"><span>Aily Labs · 2025 – present</span></div>
+            <p class="explanation" hidden>Each row is one product. Mint bars are past sales, with many empty weeks, and the newest product has almost no history. All of the histories feed one shared model. It then forecasts every row (gold), including the new product, by using what it learned from the others. The products and sales are invented.</p>
           </div>
         </li>
       </ul>
@@ -149,7 +174,7 @@
           <noscript><img width="160" height="120" src="assets/thumbs/disentanglement.png" alt="Mixed chat messages are sorted into three conversations."></noscript>
           <div>
             <h3>Conversation disentanglement <span>LLM research</span></h3>
-            <p>In a busy group chat, several conversations overlap. I developed an LLM-based approach that works out which messages belong together. It improved state-of-the-art precision by 8% on the Ubuntu IRC dataset.</p>
+            <p>In a busy group chat, several conversations overlap. I developed an LLM-based approach that works out which messages belong together, in order to retrieve the separate conversations and extract all the information in the chat. It improved state-of-the-art precision by 8% on the Ubuntu IRC dataset.</p>
             <div class="resources"><span>University of Sydney · 2025 – 2026</span><a href="https://github.com/asovorio/llm-zero-shot-disentanglement">Code</a></div>
             <p class="explanation" hidden>All nine messages arrive in one channel. The language model reads them in order and gives each one a colour for the conversation it belongs to. The messages then separate into three threads. The messages are schematic and do not come from the dataset.</p>
           </div>
@@ -167,8 +192,8 @@
           <noscript><img width="160" height="120" src="assets/thumbs/audience.png" alt="Gaps in a TV audience chart fill in to form a smooth curve."></noscript>
           <div>
             <h3>TV audience measurement <span>Kantar</span></h3>
-            <p>Spain’s official TV ratings are based on a panel of 7,000 people meters. The goal was to add finer detail, by province and channel, and to reduce the number of zero audiences. With Kantar’s AI team, I developed a statistical model that improved the precision and granularity of the ratings. It cut zero audiences by more than 90% while keeping audience shares stable.</p>
-            <p>I was in charge of the technical development, and contributed to the algorithm design led by the head of statistics and a principal data scientist. I also deployed the model as an Airflow pipeline, with 100% uptime over its first six months. The ratings underpin a $2B ad market, and the industry approved the model unanimously.</p>
+            <p>Spain’s official TV ratings were based on a panel of 7,000 audiometers. The goal of the model was to increase precision and detail across all granularities, from country level to province-channel level, and to reduce the number of zero audiences reported. Within Kantar’s statistics team, I developed a statistical model that improved the precision and granularity of the ratings. It cut zero audiences by more than 90% while keeping audience shares stable.</p>
+            <p>I was in charge of all the technical development, and contributed to the algorithm design with the CTO and a principal Data Scientist. I also deployed the model as an Airflow pipeline, with 100% uptime over its first six months in production. The ratings underpin a $2B ad market, and the industry approved the model unanimously.</p>
             <div class="resources"><span>Kantar · 2023 – 2024</span><a href="https://www.elconfidencial.com/television/2023-03-23/kantar-solucion-medicion-audiencias-television-tamaescale_3598186/">El Confidencial</a><a href="https://videoweek.com/2024/01/16/how-spanish-broadcasters-have-cut-out-zero-ratings/">VideoWeek</a></div>
             <p class="explanation" hidden>The screen shows one channel in one province over a day. At first, many time slots have no measured viewers (pink) and the rest jump up and down. As the model passes across the chart, the empty slots fill in and the audience follows a smoother curve. The counter tracks the zeros that remain. All figures in the animation are invented.</p>
           </div>
@@ -187,7 +212,7 @@
           <div>
             <h3>Internal fraud detection <span>Mango</span></h3>
             <p>The aim was to reduce the manual review of internal fraud alerts across more than 2,500 Mango points of sale, with machine learning suggesting the top cases to check.</p>
-            <p>I built the solution end to end, with guidance from the data science team. I also ran the weekly meetings with the fraud detection team, gathering their requirements and presenting progress. The result was a set of new and improved alerts, an outlier detection model running daily on Airflow and a Streamlit dashboard to explore the cases. It was also my Bachelor’s thesis, graded 9.6/10.</p>
+            <p>I built the solution end to end, with guidance from the data science team. I also ran the weekly meetings with the fraud detection team, made up of non-technical stakeholders, gathering their requirements and communicating complex technical concepts to them. The result was a set of new and improved alerts, an outlier detection model running daily on Airflow in a containerised Docker image, and a Streamlit dashboard to explore the cases. It was also my Bachelor’s thesis, graded 9.6/10.</p>
             <div class="resources"><span>Mango · 2022 – 2023</span></div>
             <p class="explanation" hidden>Each gold dot is a point of sale. Receipts pass under the scanner one by one. When one looks unusual, it turns red and a line leads back to its store. The store positions and receipts are invented, and the scene does not describe the detection rules.</p>
           </div>
