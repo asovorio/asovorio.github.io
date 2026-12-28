@@ -73,7 +73,7 @@
       </figure>
       <div class="bio">
         <p>I'm a Mid Applied AI Engineer at <a href="https://www.ailylabs.com/">Aily Labs</a> in Barcelona, where I build forecasting models and GenAI/LLM solutions that large companies use in production.</p>
-        <p>At the University of Sydney, I researched NLP, applying LLMs to separate the overlapping conversations in group chats. Before that, I worked on a new statistical model for Spain's official TV audience measurement at Kantar.</p>
+        <p>At the University of Sydney, I researched NLP, applying LLMs to separate the overlapping conversations in group chats. Before that, I worked on a new statistical model for Spain's official TV audience measurement at Kantar and did a 1-year internship at Mango, where I developed an ML-based fraud detection solution.</p>
       </div>
       <nav class="contact" aria-label="Contact and profiles">
         <a href="mailto:cristianizquierdoromero@gmail.com">
@@ -142,10 +142,10 @@
           <noscript><img width="160" height="120" src="assets/thumbs/demand.png" alt="Two demand forecasts start at the same week."></noscript>
           <div>
             <h3>Demand forecasting <span>Fortune 500 pharma</span></h3>
-            <p>I built a demand forecasting model for the multi-billion-dollar supply chain of a Fortune 500 pharma company, benchmarked against an existing one. In production, it improved accuracy (1&nbsp;−&nbsp;WAPE) by 2.5 percentage points.</p>
+            <p>I built a demand forecasting model for the multi-billion-dollar supply chain of a Fortune 500 pharma company, benchmarked against an existing one. In production, it improved accuracy (1&nbsp;−&nbsp;WAPE) by 2.5% at SKU level (an absolute gain, not a relative one).</p>
             <p>I led the technical work in a team of three Data Scientists, from the main model design decisions to the experiments. The best method was a hybrid of local statistical models, transformer foundation models and global boosting models, combined according to how intermittent and variable each SKU’s time series was.</p>
             <div class="resources"><span>Aily Labs · 2025 – present</span></div>
-            <p class="explanation" hidden>Mint is weekly demand. Two forecasts start at the white line, one from the new model (gold) and one from the existing model (blue). As real demand arrives, the lilac gaps show how far the existing model’s forecast falls from it. The chart uses invented data. The 2.5 point gain in accuracy, measured as 1 − WAPE, is the project’s result in production.</p>
+            <p class="explanation" hidden>Mint is weekly demand. Two forecasts start at the white line, one from the new model (gold) and one from the existing model (blue). As real demand arrives, the lilac gaps show how far the existing model’s forecast falls from it. The chart uses invented data. The 2.5% absolute gain in accuracy at SKU level, measured as 1 − WAPE, is the project’s result in production.</p>
           </div>
         </li>
         <li id="luxury">
@@ -158,7 +158,7 @@
             <p>A global luxury fashion retailer wanted a machine learning model to predict net sales for all its SKUs across all its markets. The model I developed delivered strong accuracy in production, despite highly intermittent demand and short sales histories for most SKUs.</p>
             <p>I had full ownership of the project and worked autonomously, together with an intern. The best method reframed the problem as a regression, with a global boosting model that learned across present and past SKUs. This cross-learning helped it overcome the extreme intermittence and variance of the data at SKU-market level, where luxury sales volumes are very low.</p>
             <div class="resources"><span>Aily Labs · 2025 – present</span></div>
-            <p class="explanation" hidden>Each row is one product. Mint bars are past sales, with many empty weeks, and the newest product has almost no history. All of the histories feed one shared model. It then forecasts every row (gold), including the new product, by using what it learned from the others. The products and sales are invented.</p>
+            <p class="explanation" hidden>Each row is one product. Mint bars are past sales, with many empty weeks, and the newest product has almost no history. All of the histories feed one shared model. It then forecasts every row (gold), including the new product, by using what it learned from the others. The forecasts keep the empty weeks that are typical of luxury sales. The products and sales are invented.</p>
           </div>
         </li>
       </ul>

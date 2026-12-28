@@ -13,7 +13,7 @@ ResearchPixels.register('luxury', {
       [1,0,0,0,2,0,0,0,0,3,0,0,0,1,0],
       [-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,0,2,0]
     ];
-    const next=[[1,2,1,3,2],[2,1,3,3,2],[1,1,2,1,2],[2,3,2,4,3]];
+    const next=[[0,0,3,0,0,0,1,0],[0,4,0,0,0,2,0,0],[1,0,0,0,3,0,0,0],[0,0,2,0,0,0,0,3]];
     const tone=[C.pink,C.lilac,C.sky,C.gold];
     function bag(x,y) {
       box(x+5,y,9,8,C.rust,3); box(x+7,y+2,5,6,C.paper,2);
@@ -83,10 +83,10 @@ ResearchPixels.register('luxury', {
         const y=base(i);
         for(let x=MX+13;x<MX+13+9*Math.min(1,f*3);x+=2) dot(x,y-9,C.gold);
         row.forEach((v,k)=>{
-          const h=Math.round(v*3*Math.max(0,Math.min(1,f*5-k)));
+          const x=FX+1+k*step, h=Math.round(v*3*Math.max(0,Math.min(1,f*8-k)));
+          if(v===0) {if(f*8>k) rect(x,y-1,3,1,C.tan);return;}
           if(!h) return;
-          const x=FX+1+k*6;
-          rect(x,y-h,5,h,C.orange); rect(x,y-h,4,h,C.gold); rect(x,y-h,5,1,C.light);
+          rect(x,y-h,3,h,C.orange); rect(x,y-h,2,h,C.gold); rect(x,y-h,3,1,C.light);
         });
       });
     };

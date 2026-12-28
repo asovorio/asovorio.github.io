@@ -1,5 +1,5 @@
 // Demand forecasting · weekly demand, two forecasts and a packing line.
-// Every number is invented. Only the 2.5 point gain comes from the project.
+// Every number is invented. Only the 2.5% absolute gain comes from the project.
 ResearchPixels.register('demand', {
   alt:'A demand chart above a line of medicine packs. Two forecasts start at the same week. As real demand arrives, it stays close to the new forecast and drifts from the earlier one. The data is invented.',
   still:6.3,
@@ -77,7 +77,7 @@ ResearchPixels.register('demand', {
       const gain=gate(t,5.4,6,7.4,7.8);
       if(gain>.4) {
         box(12,20,60,13,C.gold,2); box(13,21,58,11,C.ink,2);
-        label('+2.5 POINTS',42,24,C.light,'center');
+        label('+2.5% ABSOLUTE',42,24,C.light,'center');
       }
       // Belt: one full circuit per loop.
       const move=t*20;
