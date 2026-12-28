@@ -1,6 +1,6 @@
 # Cristian Izquierdo
 
-Portfolio page with an animated pixel-art Barcelona skyline and one illustration per project.
+[Portfolio page](https://cristian-izquierdo.github.io/) with an animated pixel-art Barcelona skyline and one illustration per project.
 
 ## Local preview
 
